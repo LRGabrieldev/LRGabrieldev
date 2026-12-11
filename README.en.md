@@ -144,6 +144,45 @@ Projects featured in **[@vot.tech](https://www.instagram.com/vot.tech/)** videos
   <img alt="" src="./assets/divider-dark.svg" width="100%" />
 </picture>
 
+## Corporate Experience · Private Projects (Crosoften)
+
+Enterprise **Angular** web applications where I worked as a **Front-end Developer (PJ)** leading the end-to-end Front-end ↔ Back-end integration architecture *(private repositories under NDA — the links below open public technical architecture case studies)*:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="./cases/drop-web.md">Drop Web — Operations Admin Panel</a></h3>
+      <p><sub><code>PRIVATE REPOSITORY · CROSOFTEN</code> &nbsp;·&nbsp; <code>ANGULAR 13</code> &nbsp;·&nbsp; <code>REST API</code></sub></p>
+      <p>Enterprise administrative dashboard for on-demand automotive services with full API integration across <b>8 domain modules</b>.</p>
+      <ul>
+        <li><b>HTTP &amp; Auth Layer:</b> 14 domain-scoped services, JWT authentication via <code>AuthInterceptor</code>, and 3 <i>Route Resolvers</i>.</li>
+        <li><b>Integrated Features:</b> server-side pagination (<code>HttpParams</code>), multipart uploads (<code>FormData</code>), weekly payouts, and live <b>Google Maps</b> provider tracking.</li>
+      </ul>
+      <p><code>Angular 13</code> <code>TypeScript</code> <code>RxJS</code> <code>Angular Material</code> <code>Tailwind CSS</code> <code>Google Maps</code></p>
+      <p><a href="./cases/drop-web.md"><b>Read technical case study →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="./cases/bravo-food-web.md">Bravo Food Web — Financial Management</a></h3>
+      <p><sub><code>PRIVATE REPOSITORY · CROSOFTEN</code> &nbsp;·&nbsp; <code>ANGULAR 16</code> &nbsp;·&nbsp; <code>STANDALONE</code></sub></p>
+      <p>Multi-role (<i>Business</i> and <i>Employee</i>) cash-flow and financial management platform built with <i>Standalone Components</i> and lazy loading.</p>
+      <ul>
+        <li><b>HTTP &amp; Session Layer:</b> <code>BaseRequestService</code> + <code>ApiRequestService</code> covering 10 REST domains, Bearer token <code>HttpRequestInterceptor</code>, and global <code>401</code> handling.</li>
+        <li><b>Integrated Domains:</b> inflows, outflows, transfers, invoices, due dates, receivables, operations, categories, and full employee CRUD.</li>
+      </ul>
+      <p><code>Angular 16</code> <code>TypeScript</code> <code>RxJS</code> <code>Angular Material</code> <code>Tailwind CSS</code> <code>ApexCharts</code></p>
+      <p><a href="./cases/bravo-food-web.md"><b>Read technical case study →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
 ## Tech Stack
 
 **Languages**
@@ -158,6 +197,9 @@ Projects featured in **[@vot.tech](https://www.instagram.com/vot.tech/)** videos
 
 ![React](https://img.shields.io/badge/React-111218?style=for-the-badge&logo=react&logoColor=EC511A)
 ![Next.js](https://img.shields.io/badge/Next.js-111218?style=for-the-badge&logo=nextdotjs&logoColor=EC511A)
+![Angular](https://img.shields.io/badge/Angular-111218?style=for-the-badge&logo=angular&logoColor=EC511A)
+![RxJS](https://img.shields.io/badge/RxJS-111218?style=for-the-badge&logo=reactivex&logoColor=EC511A)
+![Angular Material](https://img.shields.io/badge/Angular_Material-111218?style=for-the-badge&logo=angular&logoColor=EC511A)
 ![Vite](https://img.shields.io/badge/Vite-111218?style=for-the-badge&logo=vite&logoColor=EC511A)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111218?style=for-the-badge&logo=tailwindcss&logoColor=EC511A)
 ![Three.js](https://img.shields.io/badge/Three.js-111218?style=for-the-badge&logo=threedotjs&logoColor=EC511A)
